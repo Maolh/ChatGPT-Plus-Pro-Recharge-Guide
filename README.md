@@ -1,3 +1,18 @@
+---
+title: ChatGPT Plus充值教程：国内支付方式与开通步骤
+description: 国内用户如何开通ChatGPT Plus/Pro？本文介绍支付渠道、常见充值问题及账号安全注意事项。
+keywords:
+  - ChatGPT Plus充值
+  - ChatGPT Pro充值
+  - ChatGPT国内支付
+  - ChatGPT订阅教程
+  - ChatGPT支付宝支付
+tags:
+  - ChatGPT
+  - AI工具
+  - 订阅教程
+---
+
 <div align="center">
 
 # ChatGPT 代充 · ChatGPT Plus / Pro 充值订阅开通 — ProdClub
